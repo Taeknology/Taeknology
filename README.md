@@ -30,11 +30,11 @@ I also provide technical guidance on the design and development of managed DBMS 
 ### Recently Merged
 
 <!-- OSS-PR-LIST:START -->
+- [ClickHouse #137423](https://github.com/ClickHouse/ClickHouse/pull/137423) — Test partition pruning for arrays and tuples compared with `Enum` constants
 - [Valkey #5715](https://github.com/valkey-io/valkey/pull/5715) — Fix AOF timestamp formatting on 32-bit builds
 - [Valkey #5718](https://github.com/valkey-io/valkey/pull/5718) — Use the compiler CTZ builtin directly in HyperLogLog
 - [Valkey #4313](https://github.com/valkey-io/valkey/pull/4313) — Deflake diskless timeout replica count assertion
 - [ClickHouse #105472](https://github.com/ClickHouse/ClickHouse/pull/105472) — Expose aggregate dictionary metrics in system.asynchronous_metrics
-- [CPython #155171](https://github.com/python/cpython/pull/155171) — gh-150942: Speed up BytesIO.readlines() using reference-stealing append
 <!-- OSS-PR-LIST:END -->
 
 ## GitHub Activity
